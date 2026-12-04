@@ -1,0 +1,10 @@
+name: skyee_example
+description: Skyee for Flutter example
+publish_to: none
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  skyee:
+    path: ..

@@ -1,0 +1,75 @@
+/* Skyee design data: colour palette (23 hues × 10 shades = 230 colours), font stacks (12) and typography presets (48).
+   Used by scripts/gen-utilities.mjs (CSS) and the docs pages. Add a hue / font / text style here and run `npm run ui`. */
+export const SHADES = [50, 100, 200, 300, 400, 500, 600, 700, 800, 900];
+const L = [96, 90, 80, 70, 60, 50, 42, 34, 26, 16];
+/* name, hue°, saturation% */
+export const HUES = [['red', 0, 78], ['orange', 24, 90], ['amber', 40, 92], ['yellow', 52, 90], ['lime', 82, 70], ['green', 140, 62], ['emerald', 158, 64], ['teal', 176, 70], ['cyan', 190, 80], ['sky', 203, 85], ['blue', 220, 82], ['indigo', 240, 70], ['violet', 262, 70], ['purple', 280, 65], ['fuchsia', 300, 68], ['pink', 330, 72], ['rose', 348, 78], ['navy', 216, 88], ['slate', 215, 14], ['gray', 220, 9], ['zinc', 240, 6], ['stone', 30, 8], ['brown', 28, 45]];
+const hsl = (h, s, l) => { s /= 100; l /= 100; const a = s * Math.min(l, 1 - l); const f = (n) => { const k = (n + h / 30) % 12; const v = l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)); return Math.round(255 * v).toString(16).padStart(2, '0'); }; return '#' + f(0) + f(8) + f(4); };
+export const PALETTE = HUES.map(([name, h, s]) => ({ name, shades: SHADES.map((sh, i) => ({ shade: sh, hex: hsl(h, s, L[i]) })) }));
+/* the brand navy used as the default theme colour (#051329) is "navy-900" */
+export const FONTS = [
+  ['sans', 'system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif', 'System sans'],
+  ['humanist', 'Seravek, "Gill Sans Nova", Ubuntu, Calibri, "DejaVu Sans", source-sans-pro, sans-serif', 'Humanist'],
+  ['geometric', 'Avenir, Montserrat, Corbel, "URW Gothic", source-sans-pro, sans-serif', 'Geometric'],
+  ['grotesque', '"Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif', 'Grotesque'],
+  ['rounded', 'ui-rounded, "Hiragino Maru Gothic ProN", Quicksand, Comfortaa, Manjari, "Arial Rounded MT", "Arial Rounded MT Bold", Calibri, source-sans-pro, sans-serif', 'Rounded'],
+  ['serif', 'Charter, "Bitstream Charter", "Sitka Text", Cambria, serif', 'Classic serif'],
+  ['old-style', '"Iowan Old Style", "Palatino Linotype", "URW Palladio L", P052, serif', 'Old-style serif'],
+  ['transitional', 'Georgia, "Times New Roman", Times, serif', 'Transitional serif'],
+  ['slab', 'Rockwell, "Rockwell Nova", "Roboto Slab", "DejaVu Serif", "Sitka Small", serif', 'Slab serif'],
+  ['mono', 'ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, "DejaVu Sans Mono", monospace', 'Monospace'],
+  ['condensed', '"Arial Narrow", "Roboto Condensed", "Helvetica Neue Condensed", sans-serif-condensed, sans-serif', 'Condensed'],
+  ['script', '"Segoe Script", "Brush Script MT", "Snell Roundhand", cursive', 'Script'],
+];
+/* name, css, sample text */
+export const TYPES = [
+  ['display-1', 'font-size: clamp(3rem, 8vw, 5.5rem); font-weight: 800; line-height: 1; letter-spacing: -.04em;', 'Display one'],
+  ['display-2', 'font-size: clamp(2.6rem, 7vw, 4.5rem); font-weight: 800; line-height: 1.02; letter-spacing: -.035em;', 'Display two'],
+  ['display-3', 'font-size: clamp(2.2rem, 6vw, 3.5rem); font-weight: 700; line-height: 1.05; letter-spacing: -.03em;', 'Display three'],
+  ['display-4', 'font-size: clamp(2rem, 5vw, 3rem); font-weight: 700; line-height: 1.1; letter-spacing: -.025em;', 'Display four'],
+  ['display-serif', 'font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 700; line-height: 1.05; letter-spacing: -.02em;', 'Serif display'],
+  ['display-light', 'font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 200; line-height: 1.05; letter-spacing: -.03em;', 'Light display'],
+  ['display-outline', 'font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 900; color: transparent; -webkit-text-stroke: 2px currentColor; line-height: 1.05;', 'Outline'],
+  ['headline-1', 'font-size: 2.25rem; font-weight: 700; line-height: 1.15; letter-spacing: -.02em;', 'Headline one'],
+  ['headline-2', 'font-size: 1.875rem; font-weight: 700; line-height: 1.2; letter-spacing: -.015em;', 'Headline two'],
+  ['headline-3', 'font-size: 1.5rem; font-weight: 700; line-height: 1.25;', 'Headline three'],
+  ['headline-4', 'font-size: 1.25rem; font-weight: 700; line-height: 1.3;', 'Headline four'],
+  ['headline-5', 'font-size: 1.125rem; font-weight: 700; line-height: 1.35;', 'Headline five'],
+  ['headline-6', 'font-size: 1rem; font-weight: 700; line-height: 1.4;', 'Headline six'],
+  ['title-lg', 'font-size: 1.375rem; font-weight: 600; line-height: 1.3;', 'Large title'],
+  ['title-md', 'font-size: 1.125rem; font-weight: 600; line-height: 1.35;', 'Medium title'],
+  ['title-sm', 'font-size: .95rem; font-weight: 600; line-height: 1.4;', 'Small title'],
+  ['subtitle-1', 'font-size: 1.125rem; font-weight: 500; line-height: 1.5; color: var(--sky-muted);', 'Subtitle one'],
+  ['subtitle-2', 'font-size: .95rem; font-weight: 500; line-height: 1.5; color: var(--sky-muted);', 'Subtitle two'],
+  ['lead', 'font-size: 1.25rem; line-height: 1.6; color: var(--sky-muted);', 'Lead paragraph for introductions'],
+  ['body-lg', 'font-size: 1.125rem; line-height: 1.7;', 'Large body text for comfortable reading'],
+  ['body', 'font-size: 1rem; line-height: 1.6;', 'Default body text'],
+  ['body-sm', 'font-size: .9rem; line-height: 1.55;', 'Small body text'],
+  ['caption', 'font-size: .8rem; line-height: 1.4; color: var(--sky-muted);', 'Caption text'],
+  ['footnote', 'font-size: .72rem; line-height: 1.4; color: var(--sky-muted);', 'Footnote text'],
+  ['overline', 'font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--sky-muted);', 'Overline'],
+  ['eyebrow', 'font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--sky-primary);', 'Eyebrow'],
+  ['kicker', 'font-size: .85rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;', 'Kicker'],
+  ['tagline', 'font-size: 1.05rem; font-style: italic; color: var(--sky-muted);', 'A short tagline'],
+  ['label-lg', 'font-size: .95rem; font-weight: 600;', 'Large label'],
+  ['label-md', 'font-size: .85rem; font-weight: 600;', 'Medium label'],
+  ['label-sm', 'font-size: .75rem; font-weight: 600; letter-spacing: .02em;', 'Small label'],
+  ['button-text', 'font-size: .95rem; font-weight: 600; letter-spacing: .01em;', 'Button text'],
+  ['nav-link', 'font-size: .95rem; font-weight: 500;', 'Navigation link'],
+  ['breadcrumb', 'font-size: .85rem; color: var(--sky-muted);', 'Home / Docs / Page'],
+  ['quote', 'font-size: 1.25rem; font-style: italic; line-height: 1.55; border-inline-start: 4px solid var(--sky-primary); padding-inline-start: 16px;', 'Good design is obvious.'],
+  ['pull-quote', 'font-family: Georgia, serif; font-size: 1.75rem; line-height: 1.35; font-weight: 600; text-align: center;', '“Simple is powerful.”'],
+  ['code-inline', 'font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .9em; background: var(--sky-surface-2); padding: .1em .4em; border-radius: 6px;', 'npm install skyee'],
+  ['code-block', 'font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .85rem; line-height: 1.6; white-space: pre;', 'const sky = true;'],
+  ['price', 'font-size: 2.25rem; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -.02em;', '$19.00'],
+  ['stat', 'font-size: 3rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums;', '48,210'],
+  ['numeral', 'font-size: 1rem; font-variant-numeric: tabular-nums slashed-zero;', '0123456789'],
+  ['small-caps', 'font-variant-caps: all-small-caps; letter-spacing: .06em; font-weight: 600;', 'Small capitals'],
+  ['wide-caps', 'text-transform: uppercase; letter-spacing: .25em; font-weight: 600; font-size: .85rem;', 'Wide capitals'],
+  ['condensed-title', 'font-family: "Arial Narrow", "Roboto Condensed", sans-serif; font-weight: 700; text-transform: uppercase; font-size: 1.5rem; letter-spacing: .02em;', 'Condensed title'],
+  ['mono-label', 'font-family: ui-monospace, Menlo, monospace; font-size: .78rem; text-transform: uppercase; letter-spacing: .08em;', 'Mono label'],
+  ['link', 'color: var(--sky-primary); text-decoration: underline; text-underline-offset: 3px; font-weight: 500;', 'Text link'],
+  ['strike', 'text-decoration: line-through; color: var(--sky-muted);', 'Old price'],
+  ['highlight', 'background: color-mix(in srgb, var(--sky-warning) 35%, transparent); padding: 0 .25em; border-radius: 4px;', 'Highlighted text'],
+  ['gradient-text', 'background-image: linear-gradient(90deg, var(--sky-primary), var(--sky-accent)); -webkit-background-clip: text; background-clip: text; color: transparent; font-weight: 800; font-size: 2rem;', 'Gradient text'],
+];

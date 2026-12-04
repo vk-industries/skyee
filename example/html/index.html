@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skyee — example (plain HTML)</title>
+  <!--
+    HOW THIS PAGE CONNECTS TO THE ICON LIBRARY
+    ------------------------------------------
+    Default:  ./skyee-icons/skyee-icons.min.css  (a copy of the library's dist/ folder sits next to this file → works by double-click)
+    Your own site, once deployed:   https://YOUR-DOMAIN/dist/skyee-icons.min.css
+    Running library on your PC:     http://localhost:5173/dist/skyee-icons.min.css   (npm run dev in the main project)
+    Try any of them without editing code:  index.html?lib=http://localhost:5173/dist/
+    The two lines below are all a normal project needs:
+  -->
+  <link id="sky-icon-css" rel="stylesheet" href="./skyee-icons/skyee-icons.min.css">
+  <script id="sky-icon-js" src="./skyee-icons/skyee-icons.min.js" defer></script>
+  <style>
+    :root { --navy: #051329; --line: #d8d9ea; --bg: #fff; --text: #000; --muted: #5b6075; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: var(--bg); }
+    header { background: var(--navy); color: #fff; padding: 28px 20px; }
+    header h1 { margin: 0 0 4px; font-size: 1.6rem; display: flex; align-items: center; gap: 10px; }
+    header p { margin: 0; opacity: .8; }
+    main { max-width: 980px; margin: 0 auto; padding: 24px 20px 60px; display: grid; gap: 28px; }
+    h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--navy); }
+    .card { border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+    .row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    code, pre { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .86rem; background: #f3f4fb; border-radius: 8px; }
+    code { padding: 2px 6px; } pre { padding: 12px; overflow: auto; margin: 10px 0 0; }
+    .status { display: flex; gap: 10px; align-items: center; padding: 12px 14px; border-radius: 12px; font-weight: 600; border: 1px solid; }
+    .status.ok { color: #0a7a3d; background: #eaf8f0; border-color: #a7e0c0; } .status.bad { color: #b42318; background: #fdeceb; border-color: #f3b4ae; } .status.wait { color: var(--muted); background: #f5f5fa; border-color: var(--line); }
+    .btn { display: inline-flex; gap: 8px; align-items: center; padding: 9px 16px; border-radius: 10px; border: 1px solid var(--navy); background: var(--navy); color: #fff; font: inherit; font-weight: 600; cursor: pointer; transition: transform .15s, box-shadow .15s; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(5, 19, 41, .25); }
+    .btn.ghost { background: #fff; color: var(--navy); }
+    .btn:hover .sky-icon { transform: scale(1.15) rotate(-6deg); } .btn .sky-icon { transition: transform .2s; }
+    input[type=text], input[type=search] { font: inherit; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; min-width: 0; flex: 1 1 260px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; margin-top: 12px; }
+    .tile { display: grid; justify-items: center; gap: 6px; padding: 12px 6px; border: 1px solid var(--line); border-radius: 12px; background: #fff; font: inherit; cursor: pointer; transition: border-color .15s, transform .15s; color: var(--text); }
+    .tile:hover { border-color: var(--navy); transform: translateY(-2px); } .tile .sky-icon { font-size: 28px; } .tile span { font-size: .72rem; color: var(--muted); font-family: ui-monospace, monospace; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1><i class="sky-icon sky-icon-home sky-icon-lg" aria-hidden="true"></i> Skyee — example project</h1>
+    <p>A plain HTML page that uses the library with one class: <code style="background:rgba(255,255,255,.14);color:#fff">&lt;i class="sky-icon sky-icon-home"&gt;&lt;/i&gt;</code></p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1 · Is the library connected?</h2>
+      <div id="status" class="status wait" role="status">Checking…</div>
+      <div class="row" style="margin-top:12px">
+        <input id="lib" type="text" aria-label="Library address" placeholder="Library folder, e.g. ./skyee-icons/  or  https://YOUR-DOMAIN/dist/">
+        <button class="btn" id="connect" type="button"><i class="sky-icon sky-icon-refresh" aria-hidden="true"></i> Connect</button>
+      </div>
+      <p style="color:var(--muted);margin:8px 0 0;font-size:.9rem">Currently loading from: <code id="from"></code></p>
+    </section>
+
+    <section class="card">
+      <h2>2 · The basics — class="sky-icon sky-icon-NAME"</h2>
+      <div class="row" style="font-size:36px;color:var(--navy)">
+        <i class="sky-icon sky-icon-home"></i><i class="sky-icon sky-icon-search"></i><i class="sky-icon sky-icon-heart"></i><i class="sky-icon sky-icon-bell"></i><i class="sky-icon sky-icon-user"></i><i class="sky-icon sky-icon-settings"></i><i class="sky-icon sky-icon-rocket"></i>
+      </div>
+      <pre>&lt;i class="sky-icon sky-icon-home"&gt;&lt;/i&gt;</pre>
+    </section>
+
+    <section class="card">
+      <h2>3 · Size and colour are normal CSS</h2>
+      <div class="row">
+        <i class="sky-icon sky-icon-star" style="font-size:16px"></i><i class="sky-icon sky-icon-star" style="font-size:24px"></i><i class="sky-icon sky-icon-star" style="font-size:40px;color:#d97706"></i>
+        <i class="sky-icon sky-icon-heart sky-icon-2xl" style="color:#dc2626"></i><i class="sky-icon sky-icon-zap sky-icon-3xl" style="color:#2563eb"></i>
+      </div>
+      <pre>&lt;i class="sky-icon sky-icon-heart sky-icon-2xl" style="color:#dc2626"&gt;&lt;/i&gt;</pre>
+    </section>
+
+    <section class="card">
+      <h2>4 · Inside buttons, with hover and motion</h2>
+      <div class="row">
+        <button class="btn" type="button"><i class="sky-icon sky-icon-download" aria-hidden="true"></i> Download</button>
+        <button class="btn ghost" type="button"><i class="sky-icon sky-icon-share" aria-hidden="true"></i> Share</button>
+        <button class="btn ghost" type="button"><i class="sky-icon sky-icon-loader sky-icon-spin" aria-hidden="true"></i> Loading…</button>
+        <i class="sky-icon sky-icon-bell sky-icon-pulse sky-icon-xl" style="color:var(--navy)" aria-label="New notification"></i>
+      </div>
+      <pre>&lt;i class="sky-icon sky-icon-loader sky-icon-spin"&gt;&lt;/i&gt;   &lt;i class="sky-icon sky-icon-bell sky-icon-pulse"&gt;&lt;/i&gt;</pre>
+    </section>
+
+    <section class="card">
+      <h2>5 · Web component (stroke is adjustable)</h2>
+      <div class="row"><sky-icon name="rocket" size="40" stroke="1.25" color="#051329"></sky-icon><sky-icon name="rocket" size="40" stroke="2" color="#051329"></sky-icon><sky-icon name="rocket" size="40" stroke="3" color="#051329"></sky-icon></div>
+      <pre>&lt;sky-icon name="rocket" size="40" stroke="1.25" color="#051329"&gt;&lt;/sky-icon&gt;</pre>
+    </section>
+
+    <section class="card">
+      <h2>6 · Every icon in the library <span id="count" style="color:var(--muted);font-weight:400"></span></h2>
+      <div class="row"><input id="q" type="search" placeholder="Search icons…" aria-label="Search icons"></div>
+      <div class="grid" id="grid"></div>
+      <p id="copied" style="color:var(--muted);font-size:.9rem;margin:10px 0 0">Click an icon to copy its HTML.</p>
+    </section>
+  </main>
+
+  <script>
+    // ── connect to the library (query ?lib=… or the box above), default ./skyee-icons/ ──
+    (function () {
+      var q = new URLSearchParams(location.search), lib = q.get('lib') || localStorage.getItem('sky-icon-example-lib') || './skyee-icons/';
+      if (!/\/$/.test(lib)) lib += '/';
+      var css = document.getElementById('sky-icon-css'), js = document.getElementById('sky-icon-js');
+      if (q.get('lib') || lib !== './skyee-icons/') { css.href = lib + 'skyee-icons.min.css'; js.src = lib + 'skyee-icons.min.js'; }
+      document.getElementById('from').textContent = lib; document.getElementById('lib').value = lib;
+      document.getElementById('connect').onclick = function () { var v = document.getElementById('lib').value.trim() || './skyee-icons/'; try { localStorage.setItem('sky-icon-example-lib', v); } catch (e) {} location.search = '?lib=' + encodeURIComponent(v); };
+
+      var st = document.getElementById('status');
+      function say(cls, html) { st.className = 'status ' + cls; st.innerHTML = html; }
+      function probe() {
+        var i = document.createElement('i'); i.className = 'sky-icon sky-icon-home'; document.body.appendChild(i);
+        var cs = getComputedStyle(i), img = cs.getPropertyValue('--sky-icon-img') || cs.maskImage || cs.webkitMaskImage || ''; i.remove();
+        return /data:image\/svg|url\(/.test(img);
+      }
+      function draw() {
+        var list = window.SkyeeIcons && SkyeeIcons.list ? SkyeeIcons.list() : [];
+        var cssOk = probe();
+        if (cssOk && list.length) say('ok', '<i class="sky-icon sky-icon-check-circle"></i> Connected — ' + list.length + ' icons loaded. <code>sky-icon sky-icon-home</code> works.');
+        else if (cssOk) say('ok', '<i class="sky-icon sky-icon-check-circle"></i> CSS connected (classes work). The JavaScript file did not load, so the search list below is empty.');
+        else say('bad', 'Could not load the library from <code>' + lib + '</code>. Check the address (it must contain <code>skyee-icons.min.css</code>), and that the site allows other sites to load it (CORS).');
+        var grid = document.getElementById('grid'), box = document.getElementById('q');
+        document.getElementById('count').textContent = list.length ? '(' + list.length + ')' : '';
+        function render() {
+          var w = box.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+          grid.innerHTML = '';
+          list.filter(function (x) { var h = x.name + ' ' + x.tags + ' ' + x.category; return w.every(function (t) { return h.indexOf(t) > -1; }); }).forEach(function (x) {
+            var b = document.createElement('button'); b.type = 'button'; b.className = 'tile'; b.title = x.name;
+            b.innerHTML = '<i class="sky-icon sky-icon-' + x.name + '"></i><span>' + x.name + '</span>';
+            b.onclick = function () { var t = '<i class="sky-icon sky-icon-' + x.name + '"></i>'; (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).catch(function () {}); document.getElementById('copied').textContent = 'Copied: ' + t; };
+            grid.appendChild(b);
+          });
+        }
+        box.oninput = render; render();
+      }
+      window.addEventListener('load', function () { setTimeout(draw, 50); });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+name: skyee
+description: Skyee icons (1125), colour palette and themes for Flutter. Open source by V K INDUSTRIES.
+version: 1.0.0
+homepage: https://YOUR-DOMAIN
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.22.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10

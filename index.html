@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Skyee — free open-source SVG icon library, icon maker &amp; CSS icon font | V K INDUSTRIES</title>
+  <meta name="description" content="Skyee by V K INDUSTRIES: 190+ unique, consistent SVG icons you can use with one HTML tag, plus a free online icon maker (Creation Studio), CDN links, web component and an installable offline app for designers and developers.">
+  <meta name="keywords" content="Skyee, V K INDUSTRIES, free icon library, open source icons, SVG icons, icon font alternative, CSS icons, icon maker, SVG icon editor, online icon creator, icon generator, icon set, line icons, outline icons, stroke icons, web component icons, icons for developers, icons for designers, sky-icon icons, rare icons, unique icons, icon CDN, icon sprite, PWA icons, free SVG download">
+  <meta name="author" content="V K INDUSTRIES">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#051329">
+  <meta name="color-scheme" content="light dark">
+  <meta name="application-name" content="Skyee">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Skyee">
+  <link rel="canonical" href="%VITE_WEBSITE%/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Skyee">
+  <meta property="og:title" content="Skyee — free open-source SVG icon library &amp; icon maker">
+  <meta property="og:description" content="190+ unique icons with one HTML tag. Draw your own in the Creation Studio. Free, open source, works offline.">
+  <meta property="og:url" content="%VITE_WEBSITE%/">
+  <meta property="og:image" content="%VITE_WEBSITE%/assets/og-image.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Skyee — free open-source SVG icon library &amp; icon maker">
+  <meta name="twitter:description" content="190+ unique icons with one HTML tag. Draw your own in the Creation Studio.">
+  <meta name="twitter:image" content="%VITE_WEBSITE%/assets/og-image.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" href="/assets/icons/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+    {"@type":"Organization","@id":"%VITE_WEBSITE%/#org","name":"V K INDUSTRIES","url":"%VITE_WEBSITE%/","logo":"%VITE_WEBSITE%/assets/icons/android-chrome-512x512.png"},
+    {"@type":"WebSite","@id":"%VITE_WEBSITE%/#site","name":"Skyee","url":"%VITE_WEBSITE%/","publisher":{"@id":"%VITE_WEBSITE%/#org"},"potentialAction":{"@type":"SearchAction","target":"%VITE_WEBSITE%/#/icons?q={search_term_string}","query-input":"required name=search_term_string"}},
+    {"@type":"SoftwareApplication","name":"Skyee","applicationCategory":"DesignApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/licenses/MIT","description":"Open-source SVG icon library with a built-in icon creation studio.","publisher":{"@id":"%VITE_WEBSITE%/#org"}}]}</script>
+  <script>
+    /* apply saved theme before first paint (no flash) */
+    try {
+      var s = JSON.parse(localStorage.getItem('sky.settings') || '{}');
+      var dark = s.theme === 'dark' || ((!s.theme || s.theme === 'system') && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      if (s.font) document.documentElement.dataset.font = s.font;
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="/dist/skyee-icons.css">
+</head>
+<body>
+  <div id="boot" role="status" aria-live="polite">
+    <div class="boot-in"><img src="/assets/icons/android-chrome-192x192.png" alt="" width="72" height="72"><div style="margin-top:14px">Skyee</div><div class="bar"></div><div id="boot-msg" style="margin-top:12px;font-weight:500;opacity:.8"></div></div>
+  </div>
+  <div id="root"><div class="seo-fallback">
+    <h1>Skyee — free open-source SVG icon library &amp; icon maker</h1>
+    <p>Skyee by V K INDUSTRIES is a free icon library with unique, consistent line icons for websites and apps. Use any icon with one tag: <code>&lt;i class="sky-icon sky-icon-home"&gt;&lt;/i&gt;</code>. Change colour with CSS <code>color</code> and size with <code>font-size</code>.</p>
+    <ul><li>Open-source SVG icons, icon font alternative, sprite, web component, JSON API and CDN links</li><li>Creation Studio: a free online SVG icon editor with rulers, guides, alignment and auto layout</li><li>Installable offline app (PWA), dark and light themes</li></ul>
+    <nav><a href="/i/">Browse all icons</a> · <a href="#/docs">Documentation</a> · <a href="#/studio">Creation Studio</a> · <a href="#/community">Community</a></nav>
+  </div></div>
+  <noscript><div style="padding:40px;text-align:center;font-family:system-ui,sans-serif"><h1>JavaScript is required</h1><p>Skyee is an app that runs in your browser. Please enable JavaScript and reload.</p></div></noscript>
+  <script>
+    /* if the app has not started after 8 s, show a recoverable error instead of an endless loader */
+    setTimeout(function () {
+      var b = document.getElementById('boot');
+      if (b && !window.__skyReady) {
+        var m = document.getElementById('boot-msg');
+        m.innerHTML = 'This is taking longer than expected. <a href="" onclick="location.reload();return false" style="color:inherit;font-weight:700">Reload</a>';
+      }
+    }, 8000);
+  </script>
+  <script src="/dist/skyee-icons.js"></script>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
