@@ -1,5 +1,5 @@
 title: How to add SVG icons to a website with one HTML tag
-description: A step-by-step guide to adding 1125 free SVG icons to any website using one stylesheet and one HTML tag. Size, colour and accessibility included.
+description: A step-by-step guide to adding 7,000+ free SVG icons to any website using one stylesheet and one HTML tag. Size, colour and accessibility included.
 
 Icons make a page easier to scan: a magnifier next to a search box, a bell next to notifications, an arrow on a button. The usual ways to add them are heavy (a whole icon font you only use ten glyphs of) or tedious (copy-pasting inline SVG into every page). Skyee Icons gives you a third option: link one stylesheet, then write one tag per icon.
 
@@ -11,7 +11,7 @@ Put this line in the `<head>` of your page:
 <link rel="stylesheet" href="{SITE}/dist/skyee-icons.min.css">
 ```
 
-That file defines every icon in the library, 1125 of them, as a CSS class. Nothing else has to be installed, and there is no build step. If you would rather host the file yourself, download it from the Download page and change the `href`.
+That file defines every icon in the library, 7,000+ of them, as a CSS class. Nothing else has to be installed, and there is no build step. If you would rather host the file yourself, download it from the Download page and change the `href`.
 
 ## Step 2: write the tag
 

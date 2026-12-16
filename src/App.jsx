@@ -19,8 +19,6 @@ import { About, Contact } from './pages/Pages.jsx';
 import Community from './pages/Community.jsx';
 import SkyeeDocs from './pages/SkyeeDocs.jsx';
 import { Download, Project } from './pages/Extra.jsx';
-import SupportNote from './components/SupportNote.jsx';
-import Ad, { initAutoAds } from './components/Ad.jsx';
 
 const Studio = lazy(() => import('./pages/Studio.jsx'));
 const UI = lazy(() => import('./pages/UI.jsx'));
@@ -215,7 +213,6 @@ export default function App() {
     if (!store.get('welcomed')) { store.set('welcomed', 1); setTimeout(() => toast('Press Ctrl+K (or /) anywhere to search icons and pages. Use the Studio to create your own.', 'info', { title: 'Welcome to Skyee' }), 900); }
     const boot = document.getElementById('boot');
     if (boot) setTimeout(() => { boot.classList.add('gone'); setTimeout(() => boot.remove(), 400); }, 150);
-    initAutoAds();
     window.__skyReady = true;
     return () => { window.removeEventListener('error', e1); window.removeEventListener('unhandledrejection', e2); window.removeEventListener('offline', off); window.removeEventListener('online', on); document.removeEventListener('keydown', keys); };
   }, []);
@@ -267,11 +264,9 @@ export default function App() {
         <div className={`banner banner-offline${offline ? '' : ' hide'}`} id="offline" role="status"><Icon name="wifi-off" />You are offline. Everything still works — your icons are stored on this device.</div>
         <div className={`banner banner-update${update ? '' : ' hide'}`} id="update" role="status"><Icon name="refresh" /><span className="grow">A new version of Skyee is ready.</span><button className="btn btn-sm btn-primary" onClick={() => location.reload()}>Reload</button></div>
         <main id="view" className="view-in" tabIndex={-1} aria-live="polite" ref={mainRef}>
-          <SupportNote />
           <Boundary k={route.hash}>{view}</Boundary>
-          <Ad key={route.name} />
         </main>
-        <footer className="footer"><span>© {new Date().getFullYear()} {CFG.company} · Open source under the MIT license · <a href="/privacy.html">Privacy policy</a></span><span>{nBuilt} icons · v{CFG.version}</span></footer>
+        <footer className="footer"><span>© {new Date().getFullYear()} {CFG.company} · Open source under the MIT license · <a href="/privacy.html">Privacy policy</a> · <a href="/guides/">Guides</a> · <a href="/about.html">About</a> · <a href="/contact.html">Contact</a></span><span>{nBuilt} icons · v{CFG.version}</span></footer>
       </div>
       <nav className="bottom-nav" aria-label="Primary">
         {['home', 'icons', 'studio', 'docs'].map((id) => { const n = NAV.find((x) => x.id === id); return <a key={id} href={n.href} data-nav={id} aria-current={cur(id)}><Icon name={n.ic} />{n.label}</a>; })}

@@ -201,14 +201,13 @@ const SITE = (process.env.SITE_URL || ENV.VITE_WEBSITE || 'https://YOUR-DOMAIN')
 const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 rmSync(join(pub, 'i'), { recursive: true, force: true }); mkdirSync(join(pub, 'i'), { recursive: true });
 const cap = (n) => n.replace(/-/g, ' ');
-const page = ({ title, desc, keys, canonical, body, redirect }) => `<!doctype html>
+const page = ({ title, desc, keys, canonical, body, index = false }) => `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><meta name="keywords" content="${esc(keys)}">
-<link rel="canonical" href="${canonical}"><meta name="robots" content="index, follow">
+<link rel="canonical" href="${canonical}"><meta name="robots" content="${index ? 'index, follow' : 'noindex, follow'}">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:image" content="${SITE}/assets/og-image.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg"><link rel="stylesheet" href="../dist/skyee-icons.css">
 <style>body{font-family:system-ui,Segoe UI,Roboto,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#000}code{background:#eef1f7;padding:2px 6px;border-radius:6px}.big{font-size:96px;color:#051329}a{color:#051329}ul{columns:3;list-style:none;padding:0}@media(max-width:600px){ul{columns:2}}</style>
-${redirect ? `<script>if(!/bot|crawl|spider/i.test(navigator.userAgent))location.replace(${JSON.stringify(redirect)})</script>` : ''}
 </head><body>${body}</body></html>
 `;
 const urls = [`${SITE}/`, `${SITE}/i/`, `${SITE}/privacy.html`];
@@ -218,13 +217,12 @@ for (const ic of ICONS) {
     title: `${cap(n)} icon (SVG) — free ${ic.category} icon | Skyee`,
     desc: `Free ${cap(n)} icon in the Skyee open-source library. Use it with <i class="sky-icon sky-icon-${n}"></i>, download the SVG, or copy the code. Tags: ${tags.join(', ')}.`,
     keys: [`${cap(n)} icon`, `${cap(n)} svg`, ...tags.map((t) => `${t} icon`), 'Skyee', 'free svg icons', ic.category + ' icons'].join(', '),
-    canonical: `${SITE}/i/${n}.html`, redirect: `../#/icons/${n}`,
+    canonical: `${SITE}/i/${n}.html`,
     body: `<p><a href="../">← Skyee</a> · <a href="./">All icons</a></p><i class="sky-icon sky-icon-${n} big" aria-hidden="true"></i><h1>${esc(cap(n))} icon</h1>
 <p>A free, open-source <b>${esc(ic.category)}</b> icon from <b>Skyee</b> by V K INDUSTRIES. Related: ${esc(tags.join(', '))}.</p>
 <h2>Use it</h2><p><code>&lt;i class="sky-icon sky-icon-${n}"&gt;&lt;/i&gt;</code></p><p>Download: <a href="../dist/svg/${n}.svg">${n}.svg</a> · <a href="../#/icons/${n}">Open in the app</a> · <a href="../#/studio?from=${n}">Remix in the Creation Studio</a></p>`,
   });
   writeFileSync(join(pub, 'i', n + '.html'), html);
-  urls.push(`${SITE}/i/${n}.html`);
 }
 writeFileSync(join(pub, 'i', 'index.html'), page({
   title: `All ${ICONS.length} free SVG icons — Skyee`, desc: `Browse every icon in the Skyee open-source library: ${ICONS.length} unique line icons in ${new Set(ICONS.map((i) => i.category)).size} categories.`,

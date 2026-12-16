@@ -8,9 +8,9 @@
   "scripts": {
     "icons": "node scripts/build-icons.mjs",
     "add-icon": "node scripts/add-icon.mjs",
-    "predev": "node scripts/check-env.mjs --quiet && node scripts/build-icons.mjs && node scripts/build-ui.mjs && node scripts/sign-dist.mjs",
+    "predev": "node scripts/check-env.mjs --quiet && node scripts/build-icons.mjs && node scripts/build-ui.mjs && node scripts/build-pages.mjs && node scripts/sign-dist.mjs",
     "dev": "vite",
-    "prebuild": "node scripts/check-env.mjs --quiet && node scripts/build-icons.mjs && node scripts/build-ui.mjs && node scripts/sign-dist.mjs",
+    "prebuild": "node scripts/check-env.mjs --quiet && node scripts/build-icons.mjs && node scripts/build-ui.mjs && node scripts/build-pages.mjs && node scripts/sign-dist.mjs",
     "build": "vite build",
     "preview": "vite preview",
     "test:unit": "node tests/unit.mjs",

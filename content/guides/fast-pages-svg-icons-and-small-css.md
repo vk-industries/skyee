@@ -11,7 +11,7 @@ These are the sizes of the files in the current release, measured as they sit on
 |---|---|---|
 | `skyee.min.css` (all components, themes, utilities) | about 149 KB | about 27 KB |
 | `skyee.min.js` (overlays, tabs, toasts and helpers) | about 14 KB | about 4.5 KB |
-| `skyee-icons.min.css` (all 1125 icons) | about 464 KB | about 41 KB |
+| `skyee-icons.min.css` (all 7,000+ icons) | about 4.9 MB | about 490 KB |
 | `skyee-icons-sprite.svg` (all icons in one file) | about 176 KB | smaller when compressed |
 | One individual icon SVG | a few hundred bytes | |
 
@@ -21,7 +21,7 @@ CSS compresses well because it is repetitive, which is why the gzip column is so
 
 The base CSS is modest for what it includes. Whatever you use, it is downloaded once and then cached, so the second page a visitor opens costs almost nothing.
 
-The all-in-one icon stylesheet is the heavy one, because it holds all 1125 icons as embedded data. That is the price of its convenience: one link and every icon works. If you use only a handful of icons, you are downloading a lot you do not need.
+The all-in-one icon stylesheet is the heavy one, because it holds all 7,000+ icons as embedded data. That is the price of its convenience, and at this size you should not load it on every page; use only the icons you need (sprite or single SVG files) instead. Convenience: one link and every icon works. If you use only a handful of icons, you are downloading a lot you do not need.
 
 ## Choosing an icon format
 

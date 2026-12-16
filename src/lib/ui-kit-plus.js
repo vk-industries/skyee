@@ -68,7 +68,7 @@ export const PLUS = [
   ['bento', 'Bento grid', 'Data display', 'Modern uneven feature grid.', `
 <div class="sky-bento"><div class="sky-b2 sky-r2 sky-dark"><h3>Themeable</h3><p>50 themes, light and dark.</p></div><div><b>20 KB</b><br><span class="sky-text-muted">gzipped</span></div><div><b>1125</b><br><span class="sky-text-muted">icons</span></div><div class="sky-b2"><h4>Accessible</h4><p class="sky-text-muted sky-mb-0">Focus, ARIA, contrast.</p></div></div>`, 'bento grid features layout'],
   ['activity', 'Spinner & loaders', 'Feedback', 'Spinner, bouncing dots, bar and skeleton loaders.', `
-<div class="sky-row sky-items-center"><span class="sky-spinner"></span><span class="sky-dots-loader"><i></i><i></i><i></i></span><div class="sky-progress" style="width:140px"><div class="sky-progress-bar" style="width:60%"></div></div></div>`, 'loader spinner loading dots'],
+<div class="sky-row sky-items-center"><span class="sky-spinner"></span><span class="sky-dots-loader"><i></i><i></i><i></i></span><div class="sky-progress" style="width:140px"><span style="--sky-value:60%"></span></div></div>`, 'loader spinner loading dots'],
   ['status-pills', 'Status pills & dots', 'Feedback', 'Compact status indicators, including a live pulse.', `
 <div class="sky-row"><span class="sky-pill"><span class="sky-dot sky-dot-live"></span>Live</span><span class="sky-pill"><span class="sky-dot sky-dot-ok"></span>Online</span><span class="sky-pill"><span class="sky-dot sky-dot-warn"></span>Pending</span><span class="sky-pill"><span class="sky-dot sky-dot-bad"></span>Failed</span></div>`, 'status pill dot indicator live'],
   ['cookie', 'Cookie / consent banner', 'Feedback', 'Compact bottom notice for privacy consent.', `
