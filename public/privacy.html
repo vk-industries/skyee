@@ -1,21 +1,1912 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy policy · Skyee</title><meta name="description" content="How Skyee handles information, cookies and Google AdSense advertising.">
-<style>body{font:16px/1.65 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:32px 20px;color:#0b1220}h1{margin:0 0 8px}h2{margin:28px 0 6px;font-size:1.15rem}a{color:#1d4ed8}.m{color:#5a6882}</style></head>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Privacy Policy | Skyee — V K INDUSTRIES</title>
+
+<meta name="description" content="Read the Skyee Privacy Policy. Learn how V K INDUSTRIES handles browser storage, cookies, Google AdSense advertising, icon downloads, website security and privacy choices.">
+
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://getskyee.com/privacy.html">
+
+<style>
+:root {
+  --bg: #f7f8fc;
+  --surface: #ffffff;
+  --text: #101828;
+  --muted: #667085;
+  --line: #e5e7eb;
+  --primary: #2563eb;
+  --soft: #eff6ff;
+  --shadow: 0 8px 30px rgba(16,24,40,.05);
+}
+
+[data-theme="dark"] {
+  --bg: #0b1020;
+  --surface: #111827;
+  --text: #f3f4f6;
+  --muted: #9ca3af;
+  --line: #263244;
+  --primary: #7aa7ff;
+  --soft: #172743;
+  --shadow: 0 8px 30px rgba(0,0,0,.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  font: inherit;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.topbar-inner {
+  max-width: 1180px;
+  margin: auto;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  color: var(--text);
+  font-size: 23px;
+  font-weight: 850;
+  letter-spacing: -1.2px;
+}
+
+.brand span {
+  color: var(--primary);
+}
+
+.brand small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.action {
+  border: 1px solid var(--line);
+  color: var(--text);
+  background: var(--surface);
+  padding: 8px 13px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.action:hover {
+  background: var(--soft);
+}
+
+.hero {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  padding: 55px 24px 48px;
+}
+
+.hero-inner {
+  max-width: 1180px;
+  margin: auto;
+}
+
+.eyebrow {
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 12px 0;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.15;
+  letter-spacing: -2px;
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 720px;
+  margin: 12px 0;
+}
+
+.updated {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 14px;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.layout {
+  max-width: 1180px;
+  margin: 36px auto 70px;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 265px minmax(0, 1fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.sidebar {
+  position: sticky;
+  top: 90px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
+}
+
+.sidebar h3 {
+  margin: 0 0 12px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.sidebar a {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 7px 9px;
+  border-radius: 7px;
+}
+
+.sidebar a:hover {
+  color: var(--primary);
+  background: var(--soft);
+  text-decoration: none;
+}
+
+.content {
+  min-width: 0;
+}
+
+.notice {
+  background: var(--soft);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  padding: 19px 21px;
+  margin-bottom: 22px;
+}
+
+.notice strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.notice p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.policy-section {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 28px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 100px;
+}
+
+.policy-section h2 {
+  font-size: 21px;
+  letter-spacing: -.5px;
+  margin: 0 0 14px;
+  line-height: 1.4;
+}
+
+.policy-section h3 {
+  font-size: 15px;
+  margin: 22px 0 7px;
+}
+
+.policy-section p {
+  color: var(--muted);
+  margin: 9px 0;
+}
+
+.policy-section ul {
+  padding-left: 22px;
+  color: var(--muted);
+}
+
+.policy-section li {
+  margin: 7px 0;
+}
+
+.policy-section strong {
+  color: var(--text);
+}
+
+.number {
+  color: var(--primary);
+  margin-right: 8px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.info-card {
+  padding: 15px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.info-card strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.info-card p {
+  font-size: 13px;
+  margin: 0;
+}
+
+.policy-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  font-size: 13px;
+}
+
+.policy-table th,
+.policy-table td {
+  text-align: left;
+  padding: 12px;
+  border: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.policy-table th {
+  background: var(--soft);
+  color: var(--text);
+}
+
+.policy-table td {
+  color: var(--muted);
+}
+
+.footer {
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  padding: 35px 24px;
+}
+
+.footer-inner {
+  max-width: 1180px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer p {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 5px 0;
+}
+
+.footer-links {
+  display: flex;
+  gap: 17px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+
+.back-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+
+@media(max-width:850px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    position: static;
+    max-height: none;
+  }
+
+  .sidebar nav {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .sidebar a {
+    border: 1px solid var(--line);
+  }
+}
+
+@media(max-width:560px) {
+  .topbar-inner {
+    padding: 12px 16px;
+  }
+
+  .hero {
+    padding: 38px 17px;
+  }
+
+  .layout {
+    padding: 0 13px;
+    margin-top: 20px;
+  }
+
+  .policy-section {
+    padding: 19px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .policy-table {
+    display: block;
+    overflow-x: auto;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+
+  .topbar,
+  .sidebar,
+  .back-top,
+  .top-actions,
+  .footer-links {
+    display: none !important;
+  }
+
+  .layout {
+    display: block;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .policy-section {
+    box-shadow: none;
+    break-inside: avoid;
+    border: none;
+  }
+
+  .hero {
+    padding: 20px 0;
+  }
+
+  a {
+    color: black;
+  }
+}
+</style>
+</head>
+
 <body>
-<p><a href="/">← Skyee</a></p>
-<h1>Privacy policy</h1>
-<p class="m">Skyee is a free, open-source project owned by V K INDUSTRIES. Last updated: December 2026.</p>
-<h2>What we collect</h2>
-<p>We do not ask you to create an account. Icons you draw in the Studio and your settings are stored only in your own browser (local storage) and are never uploaded.</p>
-<h2>Advertising and cookies</h2>
-<p>This site shows ads served by Google AdSense. Google and its partners may use cookies or similar technologies to show ads based on your visits to this and other websites. You can manage personalised advertising at <a href="https://adssettings.google.com" rel="noopener noreferrer">adssettings.google.com</a> and read how Google uses data at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">policies.google.com/technologies/partner-sites</a>. Where the law requires it, a consent message is shown before personalised ads.</p>
-<h2>Server logs</h2>
-<p>Our hosting provider may keep standard server logs (such as IP address and the page requested) for security and reliability.</p>
-<h2>Children</h2>
-<p>This site is not directed at children under 13 and we do not knowingly collect their data.</p>
-<h2>Your choices</h2>
-<p>You can clear local data and block or delete cookies in your browser settings at any time.</p>
-<h2>Contact</h2>
-<p>Questions about this policy: see the Contact page on this site.</p>
-</body></html>
+
+<header class="topbar">
+  <div class="topbar-inner">
+
+    <a class="brand" href="/" aria-label="Skyee home">
+      Skyee<span>.</span>
+      <small>V K INDUSTRIES</small>
+    </a>
+
+    <div class="top-actions">
+      <button class="action" onclick="window.print()">
+        Print Policy
+      </button>
+
+      <button class="action" id="themeButton">
+        Toggle Theme
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+
+    <div class="eyebrow">Legal & Privacy</div>
+
+    <h1>Privacy Policy</h1>
+
+    <p>
+      Your privacy matters to us. This policy explains how
+      Skyee handles information when you visit our website,
+      browse our icon library, use our tools, download assets
+      or interact with advertisements.
+    </p>
+
+    <p>
+      We aim to make our privacy practices understandable,
+      transparent and accessible to every visitor.
+    </p>
+
+    <div class="updated">
+      Last updated: December 20, 2026
+    </div>
+
+  </div>
+</section>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <h3>On this page</h3>
+
+    <nav>
+      <a href="#overview">1. Overview</a>
+      <a href="#scope">2. Scope</a>
+      <a href="#collection">3. Information We Collect</a>
+      <a href="#notcollect">4. Information We Do Not Request</a>
+      <a href="#storage">5. Browser Storage</a>
+      <a href="#studio">6. Icon Studio</a>
+      <a href="#downloads">7. Downloads</a>
+      <a href="#cookies">8. Cookies</a>
+      <a href="#adsense">9. Google AdSense</a>
+      <a href="#thirdparty">10. Third Parties</a>
+      <a href="#logs">11. Server Logs</a>
+      <a href="#analytics">12. Analytics</a>
+      <a href="#sharing">13. Data Sharing</a>
+      <a href="#security">14. Security</a>
+      <a href="#retention">15. Retention</a>
+      <a href="#children">16. Children's Privacy</a>
+      <a href="#international">17. International Visitors</a>
+      <a href="#rights">18. Privacy Rights</a>
+      <a href="#india">19. Indian Privacy Framework</a>
+      <a href="#opensource">20. Open Source</a>
+      <a href="#external">21. External Links</a>
+      <a href="#changes">22. Policy Changes</a>
+      <a href="#contact">23. Contact</a>
+      <a href="#definitions">24. Definitions</a>
+    </nav>
+  </aside>
+
+  <main class="content">
+
+    <div class="notice">
+      <strong>Important privacy information</strong>
+      <p>
+        Skyee does not require visitors to create an account
+        to browse its public icon library. Some website
+        functionality uses browser storage, while advertising
+        services may involve independent third-party
+        processing. Please read the relevant sections below.
+      </p>
+    </div>
+
+    <section class="policy-section" id="overview">
+      <h2><span class="number">01</span>Privacy Overview</h2>
+
+      <p>
+        Skyee is a free CSS and icon library owned and
+        maintained by V K INDUSTRIES.
+      </p>
+
+      <p>
+        Our platform provides developers, designers, students
+        and creators with access to icons, styling resources,
+        documentation and related development tools.
+      </p>
+
+      <p>
+        We believe that visitors should understand what
+        information may be processed when using a website.
+        This policy describes our approach to browser storage,
+        advertising technologies, website infrastructure,
+        downloads and privacy choices.
+      </p>
+
+      <p>
+        This policy applies to the Skyee website and its
+        associated pages, tools and features that link to it.
+      </p>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <strong>No required account</strong>
+          <p>
+            Browsing the public icon library does not require
+            a user registration account.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <strong>Browser-based settings</strong>
+          <p>
+            Certain preferences and Studio data may be stored
+            locally in your browser.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <strong>Third-party advertising</strong>
+          <p>
+            Google AdSense may use advertising technologies
+            when advertisements are displayed.
+          </p>
+        </div>
+
+        <div class="info-card">
+          <strong>Privacy choices</strong>
+          <p>
+            You can manage browser storage, cookies and
+            available advertising preferences.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="policy-section" id="scope">
+      <h2><span class="number">02</span>Scope of This Policy</h2>
+
+      <p>
+        This Privacy Policy applies to visitors accessing
+        getskyee.com and the website functionality provided
+        through the Skyee platform.
+      </p>
+
+      <p>It covers the following activities:</p>
+
+      <ul>
+        <li>Visiting the Skyee homepage.</li>
+        <li>Browsing the icon library and categories.</li>
+        <li>Searching and viewing individual icons.</li>
+        <li>Using the Icon Studio and customization tools.</li>
+        <li>Downloading SVG, PNG, CSS, JavaScript and ZIP files.</li>
+        <li>Reading documentation and tutorials.</li>
+        <li>Viewing advertisements served through Google AdSense.</li>
+        <li>Communicating through available contact channels.</li>
+      </ul>
+
+      <p>
+        Separate services or external websites linked from
+        Skyee may have their own privacy policies.
+      </p>
+    </section>
+
+    <section class="policy-section" id="collection">
+      <h2><span class="number">03</span>Information We Collect</h2>
+
+      <p>
+        The information processed during a website visit
+        depends on the features you use, your browser settings,
+        the hosting infrastructure and the third-party
+        services active on the website.
+      </p>
+
+      <h3>3.1 Information voluntarily provided</h3>
+
+      <p>
+        Skyee does not require a registration form or account
+        for ordinary browsing. If you contact us through an
+        available contact channel, we may receive the
+        information you choose to provide.
+      </p>
+
+      <p>This may include:</p>
+
+      <ul>
+        <li>Your name, if you provide it.</li>
+        <li>Your email address, if you provide it.</li>
+        <li>The subject and content of your message.</li>
+        <li>Files or screenshots you voluntarily attach.</li>
+        <li>Information necessary to respond to your enquiry.</li>
+      </ul>
+
+      <h3>3.2 Technical information</h3>
+
+      <p>
+        When you visit a website, your browser and the
+        infrastructure serving the website may process
+        technical information.
+      </p>
+
+      <p>This may include:</p>
+
+      <ul>
+        <li>IP address.</li>
+        <li>Browser type and version.</li>
+        <li>Operating system information.</li>
+        <li>Requested webpage or resource URL.</li>
+        <li>Request timestamps.</li>
+        <li>Referring webpage, when provided.</li>
+        <li>Basic device and connection information.</li>
+        <li>Security and error information.</li>
+      </ul>
+
+      <p>
+        This information may be processed by hosting providers,
+        infrastructure providers or advertising partners as
+        part of delivering and protecting the website.
+      </p>
+
+      <h3>3.3 Advertising-related information</h3>
+
+      <p>
+        When advertisements are displayed, Google and its
+        advertising partners may process information such as
+        browser identifiers, cookies, IP addresses and
+        information associated with ad requests.
+      </p>
+
+      <p>
+        The precise information depends on the applicable
+        advertising technology, user settings, consent choices
+        and regional requirements.
+      </p>
+
+      <h3>3.4 Automatically generated information</h3>
+
+      <p>
+        Certain information may be generated automatically
+        when a visitor requests a page or website resource.
+        This can include delivery records, security events,
+        error reports and performance-related information.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="notcollect">
+      <h2><span class="number">04</span>Information We Do Not Request</h2>
+
+      <p>
+        Ordinary access to Skyee does not require visitors
+        to provide the following information:
+      </p>
+
+      <ul>
+        <li>Account passwords.</li>
+        <li>Payment card information.</li>
+        <li>Bank account details.</li>
+        <li>Government identity numbers.</li>
+        <li>Personal profile information.</li>
+        <li>Home addresses.</li>
+        <li>Phone numbers.</li>
+      </ul>
+
+      <p>
+        We do not require an account password to browse,
+        search, view or download public icons.
+      </p>
+
+      <p>
+        Please do not include sensitive personal information
+        in messages or files unless it is genuinely necessary
+        for an enquiry.
+      </p>
+
+      <p>
+        This section describes the information requested
+        through ordinary website functionality. It does not
+        mean that third-party advertising or infrastructure
+        providers cannot independently process technical
+        information.
+      </p>
+    </section>
+
+    <section class="policy-section" id="storage">
+      <h2><span class="number">05</span>Browser Storage and Local Data</h2>
+
+      <p>
+        Skyee may use browser storage technologies to remember
+        settings and provide features across visits.
+      </p>
+
+      <h3>5.1 Local storage</h3>
+
+      <p>
+        Local storage is a browser feature that allows a
+        website to save information on the visitor's device.
+        The information remains available to the website
+        according to the browser's storage rules.
+      </p>
+
+      <p>Depending on the enabled features, local data may include:</p>
+
+      <ul>
+        <li>Display preferences.</li>
+        <li>Theme preferences.</li>
+        <li>Icon customization settings.</li>
+        <li>Custom icons created in the Studio.</li>
+        <li>Saved browser-side project information.</li>
+        <li>Other interface preferences.</li>
+      </ul>
+
+      <h3>5.2 Data remains in your browser</h3>
+
+      <p>
+        Studio creations and settings that are saved using
+        local browser storage are stored on your device
+        rather than being automatically uploaded to a Skyee
+        user account.
+      </p>
+
+      <p>
+        Skyee does not provide an account-based cloud
+        synchronization service for this locally stored data.
+        Features that explicitly communicate with an external
+        service, if introduced, may operate differently.
+      </p>
+
+      <h3>5.3 Clearing browser data</h3>
+
+      <p>
+        You can remove locally stored website information
+        through your browser's site settings.
+      </p>
+
+      <p>
+        Clearing local storage or website data may remove
+        saved Studio creations, preferences and other
+        browser-side information.
+      </p>
+
+      <h3>5.4 Shared devices</h3>
+
+      <p>
+        If you use a shared computer or mobile device,
+        another person with access to the same browser
+        profile may be able to access locally saved
+        website information.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="studio">
+      <h2><span class="number">06</span>Icon Studio and Custom Icons</h2>
+
+      <p>
+        Skyee provides tools that allow visitors to create,
+        customize and work with icons.
+      </p>
+
+      <h3>6.1 Creating icons</h3>
+
+      <p>
+        When you create an icon through the Studio, the
+        application may process your inputs in the browser
+        to generate SVG markup, CSS rules or other
+        downloadable assets.
+      </p>
+
+      <h3>6.2 Saving custom icons</h3>
+
+      <p>
+        Where the Studio uses browser storage, your saved
+        custom icons remain within that browser's local
+        storage.
+      </p>
+
+      <p>
+        They are not automatically published to the public
+        icon library or uploaded to a Skyee account.
+      </p>
+
+      <h3>6.3 Exporting custom icons</h3>
+
+      <p>
+        You may have the option to export custom icons
+        using available file formats such as SVG, CSS,
+        JSON or ZIP.
+      </p>
+
+      <p>
+        Exporting a file creates a copy that you control
+        through your browser and device.
+      </p>
+
+      <h3>6.4 Importing icon collections</h3>
+
+      <p>
+        When you import an icon collection, the selected
+        file is read by the browser to provide the
+        requested functionality.
+      </p>
+
+      <p>
+        Only import files from sources you trust.
+        Unexpected or malformed files may cause
+        application errors.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="downloads">
+      <h2><span class="number">07</span>Icon Downloads and Generated Files</h2>
+
+      <p>
+        Skyee provides downloadable design and development
+        resources.
+      </p>
+
+      <p>Available formats may include:</p>
+
+      <ul>
+        <li>SVG vector files.</li>
+        <li>PNG image files.</li>
+        <li>CSS stylesheets.</li>
+        <li>JavaScript resources.</li>
+        <li>JSON icon collections.</li>
+        <li>SVG sprite files.</li>
+        <li>ZIP archives containing multiple assets.</li>
+      </ul>
+
+      <h3>7.1 Download processing</h3>
+
+      <p>
+        Generated files may be created within your browser
+        before being downloaded to your device.
+      </p>
+
+      <p>
+        The browser may use temporary memory or browser
+        resources to prepare the requested download.
+      </p>
+
+      <h3>7.2 Downloaded files</h3>
+
+      <p>
+        Once a file is downloaded, it is stored and managed
+        according to your device and browser settings.
+        Skyee does not control files after they have been
+        downloaded to your device.
+      </p>
+
+      <h3>7.3 External asset delivery</h3>
+
+      <p>
+        If a resource is served through a hosting provider,
+        CDN or other external delivery service, that
+        provider may process technical request information
+        to deliver the resource.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="cookies">
+      <h2><span class="number">08</span>Cookies and Similar Technologies</h2>
+
+      <p>
+        Cookies are small data files stored by a website
+        or a third-party service in your browser.
+      </p>
+
+      <p>
+        Similar technologies may include browser storage,
+        pixels, web beacons and other identifiers.
+      </p>
+
+      <h3>8.1 Why cookies may be used</h3>
+
+      <ul>
+        <li>Website functionality.</li>
+        <li>Remembering user preferences.</li>
+        <li>Security and fraud prevention.</li>
+        <li>Advertising delivery.</li>
+        <li>Advertising measurement.</li>
+        <li>Frequency management.</li>
+      </ul>
+
+      <h3>8.2 First-party cookies</h3>
+
+      <p>
+        First-party cookies are associated with the
+        website domain that you visit.
+      </p>
+
+      <p>
+        Their use depends on the website features and
+        technologies enabled at the time of your visit.
+      </p>
+
+      <h3>8.3 Third-party cookies</h3>
+
+      <p>
+        Third-party services may place or read cookies
+        when their services are integrated into a page.
+      </p>
+
+      <p>
+        Advertising providers may use identifiers to
+        support advertising delivery, reporting and
+        personalization according to their own settings
+        and applicable requirements.
+      </p>
+
+      <h3>8.4 Managing cookies</h3>
+
+      <p>
+        Most browsers provide settings to view, block,
+        delete or restrict cookies.
+      </p>
+
+      <p>
+        Blocking certain cookies may affect the availability
+        or functionality of some third-party services.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="adsense">
+      <h2><span class="number">09</span>Google AdSense and Advertising</h2>
+
+      <p>
+        Skyee uses Google AdSense to display advertisements
+        and help support the availability and maintenance
+        of the free platform.
+      </p>
+
+      <h3>9.1 Advertising providers</h3>
+
+      <p>
+        Google and its partners may use cookies or similar
+        technologies to serve advertisements on Skyee.
+      </p>
+
+      <p>
+        These technologies may allow advertising providers
+        to recognize a browser, measure advertising
+        performance, manage ad frequency and determine
+        advertising relevance.
+      </p>
+
+      <h3>9.2 Personalized advertising</h3>
+
+      <p>
+        Depending on your location, applicable consent
+        requirements and advertising settings, Google
+        may use information associated with your browsing
+        activity to provide personalized advertisements.
+      </p>
+
+      <p>
+        Personalized advertising may use information
+        associated with previous interactions with
+        websites and applications.
+      </p>
+
+      <h3>9.3 Non-personalized advertising</h3>
+
+      <p>
+        Non-personalized advertising is not selected
+        using personal interest profiles in the same
+        way as personalized advertising.
+      </p>
+
+      <p>
+        Some technical information may still be processed
+        to deliver advertisements, prevent fraud and
+        measure advertising performance.
+      </p>
+
+      <h3>9.4 Advertising cookies</h3>
+
+      <p>
+        Google may use advertising cookies to help
+        deliver advertisements based on a user's
+        previous visits to this website or other websites.
+      </p>
+
+      <h3>9.5 Manage advertising preferences</h3>
+
+      <p>
+        You can review and manage available Google
+        advertising personalization settings using:
+      </p>
+
+      <ul>
+        <li>
+          <a href="https://adssettings.google.com/"
+             target="_blank"
+             rel="noopener noreferrer">
+            Google Ads Settings
+          </a>
+        </li>
+
+        <li>
+          <a href="https://policies.google.com/technologies/partner-sites"
+             target="_blank"
+             rel="noopener noreferrer">
+            How Google uses information from partner sites
+          </a>
+        </li>
+
+        <li>
+          <a href="https://support.google.com/adsense/answer/7549925"
+             target="_blank"
+             rel="noopener noreferrer">
+            How AdSense uses cookies
+          </a>
+        </li>
+      </ul>
+
+      <h3>9.6 Advertising consent</h3>
+
+      <p>
+        Where applicable law or Google publisher requirements
+        require consent or other privacy choices, the
+        relevant consent mechanism should be provided
+        before the associated advertising technologies
+        are used.
+      </p>
+
+      <p>
+        The availability and type of advertisements may
+        depend on your consent choices, region, browser
+        settings and Google's advertising systems.
+      </p>
+
+      <h3>9.7 Third-party advertising partners</h3>
+
+      <p>
+        Google may work with advertising partners and
+        vendors to deliver and measure advertisements.
+        Their processing is subject to their own
+        applicable privacy policies and practices.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="thirdparty">
+      <h2><span class="number">10</span>Third-Party Services</h2>
+
+      <p>
+        Some website functions may depend on third-party
+        infrastructure and services.
+      </p>
+
+      <p>Depending on the deployed configuration, these may include:</p>
+
+      <ul>
+        <li>Website hosting providers.</li>
+        <li>Content delivery networks.</li>
+        <li>Domain and DNS providers.</li>
+        <li>Google advertising services.</li>
+        <li>Security and infrastructure providers.</li>
+        <li>External documentation and resource websites.</li>
+      </ul>
+
+      <p>
+        These providers may process information necessary
+        to provide their services, such as IP addresses,
+        technical request details and browser information.
+      </p>
+
+      <p>
+        Third-party providers operate under their own
+        terms, privacy notices and technical practices.
+      </p>
+
+      <p>
+        Skyee does not control the independent privacy
+        practices of external service providers.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="logs">
+      <h2><span class="number">11</span>Server Logs and Website Security</h2>
+
+      <p>
+        Hosting and infrastructure providers may maintain
+        standard server logs to operate, protect and
+        troubleshoot the website.
+      </p>
+
+      <p>Such records may include:</p>
+
+      <ul>
+        <li>IP addresses.</li>
+        <li>Requested URLs.</li>
+        <li>Request timestamps.</li>
+        <li>HTTP response status codes.</li>
+        <li>Browser user-agent information.</li>
+        <li>Security-related events.</li>
+        <li>Technical error information.</li>
+      </ul>
+
+      <h3>11.1 Security purposes</h3>
+
+      <p>
+        Technical logs may be used by infrastructure
+        providers to investigate suspicious requests,
+        detect abuse, diagnose failures and maintain
+        service reliability.
+      </p>
+
+      <h3>11.2 Retention by hosting providers</h3>
+
+      <p>
+        Log retention periods depend on the hosting
+        provider's configuration, contractual terms
+        and applicable legal requirements.
+      </p>
+
+      <p>
+        Skyee does not claim that all infrastructure
+        logs are immediately deleted after a visit.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="analytics">
+      <h2><span class="number">12</span>Analytics and Performance</h2>
+
+      <p>
+        Website performance and reliability may be
+        monitored through technical information generated
+        by browsers and hosting infrastructure.
+      </p>
+
+      <p>
+        If analytics services are enabled, they may
+        process information such as page visits,
+        interaction events, device information and
+        approximate geographic information derived
+        from network details.
+      </p>
+
+      <p>
+        The specific analytics services, collection
+        settings and retention periods depend on the
+        tools actually deployed on the website.
+      </p>
+
+      <p>
+        This policy does not represent that a particular
+        analytics product is installed unless it is
+        actually enabled on Skyee.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="sharing">
+      <h2><span class="number">13</span>How Information May Be Shared</h2>
+
+      <p>
+        Skyee does not sell visitors' personal information
+        as a business practice.
+      </p>
+
+      <p>
+        Information may nevertheless be processed or
+        disclosed in limited circumstances.
+      </p>
+
+      <h3>13.1 Service providers</h3>
+
+      <p>
+        Hosting, infrastructure and advertising providers
+        may process information required to provide
+        their respective services.
+      </p>
+
+      <h3>13.2 Legal obligations</h3>
+
+      <p>
+        Information may be disclosed where required
+        by applicable law, valid legal process or
+        an enforceable request from an authorized
+        public authority.
+      </p>
+
+      <h3>13.3 Security and abuse prevention</h3>
+
+      <p>
+        Information may be used or disclosed when
+        reasonably necessary to investigate fraud,
+        protect website infrastructure or address
+        security incidents.
+      </p>
+
+      <h3>13.4 Business changes</h3>
+
+      <p>
+        If ownership, operations or relevant website
+        assets are transferred, information may be
+        handled as part of that transaction subject
+        to applicable law and appropriate disclosures.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="security">
+      <h2><span class="number">14</span>Data Security</h2>
+
+      <p>
+        We recognize the importance of protecting
+        information processed through the Skyee website.
+      </p>
+
+      <p>
+        Appropriate security measures should be maintained
+        across website code, infrastructure, access
+        controls and deployed services.
+      </p>
+
+      <p>Security practices may include:</p>
+
+      <ul>
+        <li>Secure website connections using HTTPS.</li>
+        <li>Maintaining updated application dependencies.</li>
+        <li>Restricting administrative access.</li>
+        <li>Monitoring infrastructure errors.</li>
+        <li>Reviewing security-related issues.</li>
+        <li>Maintaining appropriate deployment practices.</li>
+      </ul>
+
+      <p>
+        No website, storage system or internet transmission
+        can be guaranteed to be completely secure.
+      </p>
+
+      <p>
+        Visitors should also maintain the security of
+        their own devices, browsers and downloaded files.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="retention">
+      <h2><span class="number">15</span>Data Retention</h2>
+
+      <p>
+        Different categories of information may have
+        different retention periods.
+      </p>
+
+      <table class="policy-table">
+        <thead>
+          <tr>
+            <th>Information type</th>
+            <th>Retention approach</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>Browser preferences</td>
+            <td>
+              Retained in browser storage until cleared
+              or removed according to browser settings.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Custom Studio data</td>
+            <td>
+              Retained locally according to the browser's
+              storage behavior.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Downloaded files</td>
+            <td>
+              Managed by the visitor's device and
+              download settings.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Server logs</td>
+            <td>
+              Subject to hosting provider retention
+              practices and applicable requirements.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Contact messages</td>
+            <td>
+              Retained as reasonably necessary to
+              handle the enquiry and related obligations.
+            </td>
+          </tr>
+
+          <tr>
+            <td>Advertising information</td>
+            <td>
+              Subject to the relevant advertising
+              provider's policies and settings.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>
+        We do not assign a universal retention period
+        to information controlled independently by
+        third-party service providers.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="children">
+      <h2><span class="number">16</span>Children's Privacy</h2>
+
+      <p>
+        Skyee is a general-purpose development and
+        design resource platform.
+      </p>
+
+      <p>
+        The website is not specifically directed at
+        children under the age of 13.
+      </p>
+
+      <p>
+        We do not knowingly request personal information
+        from children through ordinary website browsing.
+      </p>
+
+      <p>
+        If you believe that a child has submitted
+        personal information through an available
+        contact channel, please contact us so that
+        the matter can be reviewed.
+      </p>
+
+      <p>
+        Advertising and data processing relating to
+        children are subject to applicable laws and
+        Google publisher policies.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="international">
+      <h2><span class="number">17</span>International Visitors</h2>
+
+      <p>
+        Skyee is accessible to visitors from different
+        countries and regions.
+      </p>
+
+      <p>
+        Website hosting, content delivery and advertising
+        providers may operate infrastructure in multiple
+        jurisdictions.
+      </p>
+
+      <p>
+        As a result, technical information may be
+        processed in locations outside the country
+        from which you access the website.
+      </p>
+
+      <p>
+        The legal requirements governing this processing
+        may differ depending on your location.
+      </p>
+
+      <p>
+        Where applicable, relevant safeguards and
+        requirements should be followed by the
+        responsible service providers.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="rights">
+      <h2><span class="number">18</span>Your Privacy Choices and Rights</h2>
+
+      <p>
+        Depending on your location and applicable law,
+        you may have rights relating to personal
+        information processed about you.
+      </p>
+
+      <p>These may include:</p>
+
+      <ul>
+        <li>Requesting information about personal data processing.</li>
+        <li>Requesting correction of inaccurate information.</li>
+        <li>Requesting deletion where applicable.</li>
+        <li>Withdrawing consent where processing is based on consent.</li>
+        <li>Managing available advertising preferences.</li>
+        <li>Raising a privacy-related enquiry or complaint.</li>
+      </ul>
+
+      <h3>18.1 Browser choices</h3>
+
+      <p>
+        You can manage browser storage and cookies
+        through your browser's privacy settings.
+      </p>
+
+      <h3>18.2 Advertising choices</h3>
+
+      <p>
+        You can review available Google advertising
+        personalization options through Google Ads Settings.
+      </p>
+
+      <h3>18.3 Contact requests</h3>
+
+      <p>
+        For privacy-related questions, you can use
+        the contact channel provided on the Skyee website.
+      </p>
+
+      <p>
+        We may need sufficient information to understand
+        and verify a request before responding.
+      </p>
+
+      <p>
+        Applicable legal rights, exceptions and response
+        periods depend on the laws governing the request.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="india">
+      <h2><span class="number">19</span>Indian Privacy Framework</h2>
+
+      <p>
+        Skyee is operated by V K INDUSTRIES in India.
+        We recognize the importance of applicable Indian
+        data protection and information technology laws.
+      </p>
+
+      <p>
+        Relevant legislation may include the Digital
+        Personal Data Protection Act, 2023, its
+        applicable rules and other relevant legal
+        requirements.
+      </p>
+
+      <p>
+        The commencement of provisions under the
+        Digital Personal Data Protection Act and
+        Rules is phased. The applicability of particular
+        obligations therefore depends on the relevant
+        commencement notifications and dates.
+      </p>
+
+      <p>
+        Where applicable, processing of digital personal
+        data will be handled in accordance with the
+        requirements that are in force.
+      </p>
+
+      <p>
+        This section is a general description and does
+        not replace a legal assessment of the obligations
+        applicable to the operator.
+      </p>
+
+      <p>
+        Official reference:
+        <a href="https://www.meity.gov.in/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Ministry of Electronics and Information Technology
+        </a>.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="opensource">
+      <h2><span class="number">20</span>Open-Source Project and Contributions</h2>
+
+      <p>
+        Skyee is a CSS and icon library developed
+        and maintained by V K INDUSTRIES.
+      </p>
+
+      <p>
+        Public source code and project resources may
+        be available through the project's official
+        repositories.
+      </p>
+
+      <h3>20.1 Public repositories</h3>
+
+      <p>
+        Information voluntarily submitted to a public
+        repository, such as issues, pull requests
+        or discussions, may be visible to other
+        internet users.
+      </p>
+
+      <h3>20.2 Contribution information</h3>
+
+      <p>
+        When you contribute to a public project,
+        your repository username, submitted code,
+        comments and contribution history may be
+        displayed according to the repository
+        platform's settings.
+      </p>
+
+      <h3>20.3 Repository provider</h3>
+
+      <p>
+        External code-hosting platforms operate
+        independently and have their own privacy
+        policies and terms.
+      </p>
+
+      <p>
+        Please review the privacy settings of the
+        platform before publishing personal information.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="external">
+      <h2><span class="number">21</span>External Websites and Links</h2>
+
+      <p>
+        Skyee may contain links to external websites,
+        documentation, tools, repositories and
+        third-party services.
+      </p>
+
+      <p>
+        These links are provided to help visitors
+        access relevant resources.
+      </p>
+
+      <p>
+        When you leave Skyee and visit another website,
+        that website's privacy policy and terms
+        apply to your interactions there.
+      </p>
+
+      <p>
+        We do not control the content, security
+        practices or privacy policies of independent
+        external websites.
+      </p>
+
+      <p>
+        Visitors should review the privacy information
+        of external websites before sharing personal
+        information with them.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="changes">
+      <h2><span class="number">22</span>Changes to This Privacy Policy</h2>
+
+      <p>
+        We may update this Privacy Policy when
+        the website, services, advertising systems,
+        infrastructure or applicable legal requirements
+        change.
+      </p>
+
+      <p>
+        Updates may also be necessary to clarify
+        existing practices or explain newly introduced
+        features.
+      </p>
+
+      <p>
+        When a material update is made, the revised
+        policy will be published on this page with
+        an updated revision date.
+      </p>
+
+      <p>
+        Visitors are encouraged to review this page
+        periodically.
+      </p>
+
+      <p>
+        The continued availability of the website
+        does not remove any rights that visitors
+        may have under applicable privacy laws.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="contact">
+      <h2><span class="number">23</span>Contact and Privacy Enquiries</h2>
+
+      <p>
+        If you have questions, concerns or requests
+        relating to this Privacy Policy, please
+        contact V K INDUSTRIES through the official
+        Skyee contact page.
+      </p>
+
+      <div class="info-grid">
+
+        <div class="info-card">
+          <strong>Project</strong>
+          <p>Skyee CSS & Icons Library</p>
+        </div>
+
+        <div class="info-card">
+          <strong>Operator</strong>
+          <p>V K INDUSTRIES</p>
+        </div>
+
+        <div class="info-card">
+          <strong>Website</strong>
+          <p>
+            <a href="https://getskyee.com/">
+              getskyee.com
+            </a>
+          </p>
+        </div>
+
+        <div class="info-card">
+          <strong>Contact</strong>
+          <p>
+            <a href="/#/contact">
+              Visit Skyee Contact Page
+            </a>
+          </p>
+        </div>
+
+      </div>
+
+      <p>
+        When submitting a privacy enquiry, please
+        describe your request clearly. Avoid including
+        passwords, financial details or unnecessary
+        sensitive information in your message.
+      </p>
+
+    </section>
+
+    <section class="policy-section" id="definitions">
+      <h2><span class="number">24</span>Definitions</h2>
+
+      <h3>Personal Information</h3>
+      <p>
+        Information relating to an identifiable
+        individual, as defined by applicable law.
+      </p>
+
+      <h3>Personal Data</h3>
+      <p>
+        Digital personal data or other personal
+        information as defined under the relevant
+        applicable legal framework.
+      </p>
+
+      <h3>Cookies</h3>
+      <p>
+        Small data files that websites or third-party
+        services may store in a browser.
+      </p>
+
+      <h3>Local Storage</h3>
+      <p>
+        A browser feature used to store information
+        locally on a visitor's device.
+      </p>
+
+      <h3>Third-Party Service</h3>
+      <p>
+        An independent provider that supplies
+        infrastructure, advertising, hosting or
+        another external service.
+      </p>
+
+      <h3>Advertising Identifier</h3>
+      <p>
+        A technical identifier that may be used
+        by advertising systems to support their
+        services.
+      </p>
+
+      <h3>Website Visitor</h3>
+      <p>
+        Any individual who accesses or interacts
+        with the Skyee website.
+      </p>
+
+      <h3>Processing</h3>
+      <p>
+        Operations performed on information,
+        including collection, use, storage,
+        disclosure or deletion.
+      </p>
+
+    </section>
+
+    <div class="notice">
+      <strong>Thank you for using Skyee.</strong>
+      <p>
+        We appreciate your trust in Skyee and remain
+        committed to providing a useful, accessible
+        and transparent development resource.
+      </p>
+    </div>
+
+  </main>
+
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+
+    <div>
+      <a class="brand" href="/">
+        Skyee<span>.</span>
+      </a>
+
+      <p>
+        A CSS & Icons Library by V K INDUSTRIES.
+      </p>
+
+      <p>
+        © 2026 V K INDUSTRIES. All rights reserved.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/#/docs">Documentation</a>
+      <a href="/#/icons">Icons</a>
+      <a href="/#/contact">Contact</a>
+      <a href="/terms.html">Terms</a>
+      <a href="/privacy.html">Privacy</a>
+    </div>
+
+  </div>
+</footer>
+
+<button
+  class="back-top"
+  id="backTop"
+  aria-label="Back to top"
+  title="Back to top"
+>
+  ↑
+</button>
+
+<script>
+(function () {
+  const root = document.documentElement;
+  const themeButton = document.getElementById('themeButton');
+  const backTop = document.getElementById('backTop');
+
+  // Theme preference
+  let savedTheme = null;
+
+  try {
+    savedTheme = localStorage.getItem('skyee-policy-theme');
+  } catch (e) {
+    savedTheme = null;
+  }
+
+  if (savedTheme === 'dark') {
+    root.setAttribute('data-theme', 'dark');
+  }
+
+  themeButton.addEventListener('click', function () {
+    const isDark =
+      root.getAttribute('data-theme') === 'dark';
+
+    const nextTheme = isDark ? 'light' : 'dark';
+
+    if (nextTheme === 'dark') {
+      root.setAttribute('data-theme', 'dark');
+    } else {
+      root.removeAttribute('data-theme');
+    }
+
+    try {
+      localStorage.setItem('skyee-policy-theme', nextTheme);
+    } catch (e) {
+      // Theme still works without persistent storage.
+    }
+  });
+
+  // Back to top
+  backTop.addEventListener('click', function () {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
+  });
+
+  // Show back-to-top button when scrolling
+  window.addEventListener('scroll', function () {
+    backTop.style.display =
+      window.scrollY > 350 ? 'block' : 'none';
+  }, { passive: true });
+
+  backTop.style.display = 'none';
+})();
+</script>
+
+</body>
+</html>
